@@ -22,3 +22,4 @@ function introduce(member: CohortMember): string {
 }
 
 console.log(introduce(member));
+// This function introduces a cohort member.
